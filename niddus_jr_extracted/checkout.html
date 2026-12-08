@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout — Nidus Junior</title>
+<meta name="description" content="Complete your order at Nidus Junior. Cash on delivery available in Lahore.">
+<link rel="stylesheet" href="style.css?v=20260907">
+</head>
+<body id="checkoutPage">
+<div class="topbar">FREE HOME DELIVERY IN LAHORE ON ORDERS ABOVE RS. 3,000 · KAREEM MARKET, LAHORE</div>
+<header class="site">
+  <div class="wrap nav-row">
+    <a href="index.html" class="logo">
+      <span class="mark">N</span>
+      <span>Nidus Junior<small>KIDS CLOTHING CO.</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="boys.html">Boys</a>
+      <a href="girls.html">Girls</a>
+      <a href="index.html#sale">Sale</a>
+      <a href="contact.html">Visit &amp; Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Search">⌕</button>
+      <a href="cart.html" class="icon-btn cart-link" aria-label="Cart">🧺<span class="cart-badge" id="cartBadge">0</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">≡</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-head" style="background:var(--cream);">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / Checkout</p>
+    <span class="kicker" style="color:var(--girls-deep);">ORDER DETAILS</span>
+    <h1>Checkout</h1>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap checkout-grid">
+    <div class="checkout-card">
+      <p class="checkout-kicker">CASH ON DELIVERY</p>
+      <h3>Delivery Details</h3>
+      <p class="checkout-intro">No online payment needed. We will confirm your order on WhatsApp before dispatch.</p>
+      <form id="checkoutForm" class="checkout-form" onsubmit="return false;">
+        <div class="field"><label>Full Name</label><input id="checkoutName" type="text" required></div>
+        <div class="field"><label>Phone Number</label><input id="checkoutPhone" type="tel" placeholder="03XX-XXXXXXX" required></div>
+        <div class="field"><label>Email (optional)</label><input id="checkoutEmail" type="email" placeholder="name@example.com"></div>
+        <div class="field"><label>Address Line 1</label><input id="checkoutAddress1" type="text" required></div>
+        <div class="field"><label>Address Line 2 (optional)</label><input id="checkoutAddress2" type="text"></div>
+        <div class="split-fields">
+          <div class="field"><label>City</label><input id="checkoutCity" type="text" value="Lahore" required></div>
+          <div class="field"><label>Postal Code</label><input id="checkoutPostalCode" type="text"></div>
+        </div>
+        <div class="split-fields">
+          <div class="field"><label>Payment</label><div class="cod-choice">Cash on Delivery <span>Pay when your order arrives</span></div></div>
+          <div class="field"><label>Delivery</label><div class="cod-choice">Pakistan-wide delivery <span>Rs. 250 · Free above Rs. 3,000</span></div></div>
+        </div>
+        <div class="field"><label>Notes (optional)</label><textarea id="checkoutNotes" placeholder="Any special delivery note"></textarea></div>
+        <button type="submit" class="btn btn-dark checkout-submit">Place COD Order</button>
+      </form>
+      <p id="checkoutStatus" class="form-note"></p>
+    </div>
+
+    <aside class="checkout-card">
+      <h3>Your Order</h3>
+      <div id="checkoutItems" class="checkout-items"></div>
+      <div class="checkout-total-row"><span>Subtotal</span><span id="checkoutSubtotal">Rs. 0</span></div>
+      <div class="checkout-total-row"><span>Delivery</span><span id="checkoutShipping">Rs. 0</span></div>
+      <div class="checkout-total-row grand"><span>Total</span><span id="checkoutGrandTotal">Rs. 0</span></div>
+      <p class="checkout-security">✓ Your order is reviewed by Nidus Junior before dispatch.</p>
+      <a href="cart.html" class="btn" style="border:1.5px solid var(--ink); color:var(--ink); margin-top:14px;">Back to Cart</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-logo">Nidus Junior</p>
+        <p>A kids-only clothing shop in Kareem Market, Lahore — boys &amp; girls, newborn to 14 years.</p>
+      </div>
+      <div>
+        <h6>SHOP</h6>
+        <a href="boys.html">Boys</a>
+        <a href="girls.html">Girls</a>
+        <a href="index.html#sale">Sale</a>
+      </div>
+      <div>
+        <h6>INFORMATION</h6>
+        <a href="contact.html">Visit the store</a>
+        <a href="policies.html#returns">Return &amp; exchange</a>
+        <a href="policies.html#size-guide">Size guide</a>
+      </div>
+      <div>
+        <h6>CONTACT</h6>
+        <p>Kareem Market, Lahore</p>
+        <p>Mon–Sat, 11am–9pm</p>
+        <p>WhatsApp: 0300-0000000</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NIDUS JUNIOR</span>
+      <span>MADE FOR LITTLE ONES, LAHORE</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js?v=20260903"></script>
+</body>
+</html>
